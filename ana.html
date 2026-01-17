@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cyber Support Report</title>
+  <link rel="stylesheet" href="css/complaint.css">
+</head>
+<body>
+
+<div class="report-form" id="formBox">
+
+  <h1>Cyber Support Report</h1>
+  <p class="subtitle">
+    You are not alone — أنت لست وحدك
+  </p>
+
+  <form id="reportForm">
+
+    <label>Full Name (Optional) | الاسم الكامل (اختياري)</label>
+    <input type="text" id="name" placeholder="Your name">
+
+    <label>Phone Number | رقم الهاتف</label>
+    <input type="tel" id="phone" required>
+
+    <label>Email Address | البريد الإلكتروني</label>
+    <input type="email" id="email" required>
+
+    <label>Status | الحالة</label>
+    <select id="status" required>
+      <option value="">-- Select --</option>
+      <option>My phone has been hacked | تم اختراق هاتفي</option>
+      <option>I am being blackmailed | أتعرض للابتزاز</option>
+      <option>My photos were stolen | ضاعت / سرقت صوري</option>
+      <option>I am threatened with photos | أتعرض للتهديد بالصور</option>
+      <option>Other cyber issue | مشكلة إلكترونية أخرى</option>
+    </select>
+
+    <label>Gender | الجنس</label>
+    <select id="gender" required>
+      <option>Male | ذكر</option>
+      <option>Female | أنثى</option>
+    </select>
+
+    <label>Age | العمر</label>
+    <input type="number" id="age" min="10" max="80" required>
+
+    <label>Problem Description | وصف المشكلة</label>
+    <textarea id="description" required></textarea>
+
+
+    <label>
+      Preferred Contact Person | من تفضل أن يتواصل معك
+    </label>
+    <select id="contact">
+      <option>Male | ذكر</option>
+      <option>Female | أنثى</option>
+    </select>
+
+    <button type="submit">Send Report | إرسال الشكوى</button>
+
+  </form>
+
+</div>
+
+<!-- SUCCESS SCREEN -->
+<div class="success-screen" id="successBox">
+  <h2>✅ Report Received</h2>
+  <p>
+    We understand your pain.<br>
+    Our team will help you step by step.
+  </p>
+
+  <p class="nero">
+    If necessary, <strong>NERO</strong> will personally contact you.<br>
+    إذا تطلب الأمر، سيتواصل معك NERO شخصياً.
+  </p>
+</div>
+
+
+
+
+<script src="js/script.js"></script>
+</body>
+</html>

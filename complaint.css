@@ -1,0 +1,76 @@
+.report-form, .success-screen {
+  max-width: 480px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #000;
+  color: #fff;
+  border-radius: 14px;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 0 25px rgba(76,255,76,0.15);
+}
+
+.report-form h1 {
+  color: #4cff4c;
+  text-align: center;
+}
+
+.subtitle {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #ccc;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  color: #4cff4c;
+  font-size: 14px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  background: #000;
+  color: #fff;
+  border: 1px solid #4cff4c;
+  border-radius: 6px;
+}
+
+textarea {
+  min-height: 100px;
+}
+
+.evidence-box {
+  margin-top: 15px;
+  padding: 10px;
+  background: #111;
+  border-left: 4px solid #4cff4c;
+  font-size: 13px;
+}
+
+button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 12px;
+  background: #4cff4c;
+  color: #000;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.success-screen {
+  display: none;
+  text-align: center;
+}
+
+.success-screen h2 {
+  color: #4cff4c;
+}
+
+.nero {
+  margin-top: 20px;
+  font-style: italic;
+  color: #4cff4c;
+}
